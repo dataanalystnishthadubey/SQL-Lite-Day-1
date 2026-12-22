@@ -1,5 +1,5 @@
 SQL LITE QUERIES WITH QUESTIONS AND ANSWERS
 
 Q1: Which query do we use to show all databases?
-Answer: **PRAGMA databases_list;**
+Answer: PRAGMA databases_list;
 Description: If we have a list of databases with their names, it will displayed in the Result Grid.                
