@@ -1,0 +1,22 @@
+Q: Show comparison between below mentioned commands while working with MySQL Workbench and SQL Lite.
+1. SHOW DATABASE database_name;
+2. CREATE DATABASE database_name;
+3. DROP DATABASE database_name;
+Answer: 
+# MySQL vs SQLite – Database Commands
+
+| Operation | MySQL Workbench | SQLite |
+|---|---|---|
+| Show all databases | `SHOW DATABASES;` | No direct equivalent |
+| Select a database | `USE College;` | Open/connect to `College.db` |
+| Create a database | `CREATE DATABASE College;` | Create/open `College.db` file |
+| Drop a database | `DROP DATABASE College;` | Delete the `.db` file |
+| Show current database | `SELECT DATABASE();` | `PRAGMA database_list;` |
+
+## Important Differences
+
+1. MySQL supports database creation through SQL commands.
+2. SQLite creates databases as files.
+3. SQLite does not support `USE database_name;`.
+4. SQLite does not support `DROP DATABASE database_name;`.
+5. SQLite uses `PRAGMA database_list;` to show attached databases.
